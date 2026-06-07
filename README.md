@@ -15,13 +15,6 @@
 
 ---
 
-### stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=KritanShres&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=6e40c9&icon_color=6e40c9&text_color=ffffff&hide_rank=false" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KritanShres&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=6e40c9&text_color=ffffff" height="150"/>
-
----
-
 <sub>bruh</sub>
 
 </div>
